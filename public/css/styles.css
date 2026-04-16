@@ -1,0 +1,60 @@
+.site-title {
+       color: rgb(243, 234, 234);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    background-color: rgb(107, 69, 47,0.85) ;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-bottom: 4px solid rgb(255, 255, 255);
+}
+
+body{
+    text-align:center;
+    background-image: url("../img/brown.jpg");
+
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#main {
+    background-color:rgba(255, 255, 255, 0.9);
+    font-size: 1.7rem;    
+    padding: 20px;
+    max-width: 600px; 
+    font-weight: bold;
+    margin: 60px auto;   
+    border-radius: 20px;
+    background-size: cover;
+     border: 2px solid #413306;  
+      letter-spacing: 1px; 
+}
+button {
+    padding: 10px 14px;
+    border-radius: 10px;
+    color: rgb(12, 52, 17);    
+    font-size: 20px;
+     margin-top: 15px;
+    background-color: rgb(202, 171, 143); 
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;   
+}
+
+.title-link {
+    text-decoration: none;   /* removes underline */
+    color: white;            
+    display: inline-block;
+}
+
+.title-link:visited {
+    color: white;           
+}
+
+.title-link:hover {
+    color: #f4e9e1;          
+}

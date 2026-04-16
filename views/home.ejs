@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6: Quote Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="/css/styles.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <h1 class="site-title">
+        <a href="/" class="title-link">Quote Finder</a>
+    </h1>
+
+    <div id="main">
+        <form id="searchByKeywordForm" action="/searchByKeyword" method="GET">
+            Keyword: <input type="text" name="keyword" id="keyword">
+            <button> Search Keyword </button>
+        </form>
+
+        <p id="keywordError" style="color:red;"></p>
+
+
+        <form action="/searchByAuthor" method="GET">
+            <br>
+            Author:
+            <select name="authorId">
+                <% for(let i of authors) { %>
+                    <option value="<%= i.authorId %>">
+                        <%= i.firstName %>
+                            <%= i.lastName %>
+                    </option>
+                    <% } %>
+            </select>
+
+            <button> Search By Authors </button>
+
+
+        </form>
+
+
+        <br>
+        <form action="/searchByCategory" method="GET">
+            Category:
+            <select name="category">
+                <% for (let i of categories) { %>
+                    <option value="<%= i.category %>">
+                        <%= i.category %>
+                    </option>
+                    <% } %>
+            </select>
+            <button>Search By Category</button>
+        </form>
+        <br>
+
+        <form action="/searchByLikes" method="GET">
+            Min Likes: <input type="number" name="minLikes">
+            <br>
+            <br>
+            Max Likes: <input type="number" name="maxLikes">
+            <button>Search By Likes</button>
+        </form>
+        <br>
+    </div>
+
+
+    <script src="/js/home.js"></script>
+</body>
+
+</html>
